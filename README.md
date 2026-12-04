@@ -4,8 +4,8 @@
 
 I'm a student and developer from Pakistan, building AI-powered web apps, websites and designs.
 
-## Spotlight — 3 Dec 2026 (evening)
-Paperly: my AI exam paper generator, built to help teachers create exam papers faster and spend less time formatting. Portfolio: https://its-silentdev.vercel.app
+## Spotlight — 4 Dec 2026 (morning)
+AI tip: give AI a clear structure — who it is for, what you want, the format you need, and what to avoid. Clear instructions = useful output. Portfolio: https://its-silentdev.vercel.app
 
 ## My Projects
 - **Paperly** — AI-powered exam-paper generator for schools and colleges — https://papergenerator007.lovable.app
