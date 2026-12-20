@@ -24,5 +24,7 @@ AI Web Apps · Artificial Intelligence · Web Development · Mobile Application 
 - Critical Thinking in the AI Era — HP LIFE (Oct 2026)
 
 ## Connect with me
+- Email: hello@silentdev.cv
+- Portfolio: https://silentdev.cv
 - LinkedIn: https://www.linkedin.com/in/silentdev
 - TikTok: https://www.tiktok.com/@its_silentdev
